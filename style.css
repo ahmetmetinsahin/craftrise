@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Dancing+Script:wght@400..700&family=Mozilla+Text:wght@200..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Slab:wght@100..900&display=swap');
+
+*{
+     font-family: "Poppins", sans-serif;
+}
+
+.nav-ust::after{
+    height: 90px;
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 100%;
+    height: 55%;
+    background: repeating-linear-gradient(45deg, transparent, transparent 20px, rgba(255, 107, 0, 0.05) 20px, rgba(255, 107, 0, 0.05) 40px);
+}
+
+.nav-ust{
+    width: 100%;
+    height: 90px;
+    background: linear-gradient(135deg, #1a0f0a 0%, #2d1810 25%, #3d2012 50%, #2d1810 75%, #1a0f0a 100%);
+}
+
+.border-ozel{
+    border-color: #F4B800 !important;
+}
+
+.w-35{
+    width: 23%;
+
+}
+
+.bg-ozel{
+    background-color: #1F1007;
+}
+
+.icon-ozel{
+    color: #F77348;
+}
+
+.bg-kasım{
+    background-color: #FF9A00;
+}
+
+.text-sayi{
+    color:  #FF9A00 !important;
+}
+
+.bg-alt{
+    background-color: #E2621B;
+}
+
+.foto{
+    background-image: url(img/hero-image.png);
+    width: 100%;
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.containers{
+    padding-inline: 20%;
+
+}
+
+.text-turuncu{
+    color: #E2621B;
+    
+}
+
+.bg-turuncu{
+    background-color: #FFE3D4;
+}
+
+.foto-2{
+    background-image: linear-gradient(rgba(255, 166, 0, 0.295),rgba(0, 0, 0, 0.527)),url(img/market.png);
+    width: 100%;
+    height: 30vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.bg-orange{
+    background-color: #D65712;
+}
+
+.bg-arkaplan{
+    background: linear-gradient(180deg, rgb(254 191 28) 0%, rgb(189 62 0) 100%);
+}
+
+.bg-kozmetik{
+    background:linear-gradient(180deg, rgb(114, 172, 51) 0%, rgb(24, 82, -39) 100%);
+}
+
+.position-ozel{
+    position: absolute;
+    right: 5%;
+    top: 3%;
+    
+}
+
+.text-vip{
+    color: #FF9900;
+}
+
+.btn-giris{
+    background-color: #FF9A00;
+    border-radius: 10px;
+    border: none;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    color: white;
+    font-weight: bold;
+}
+
+.text-animation{
+    animation-name: text-animation;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes text-animation{
+    0%{
+        color: orange;
+    }
+    10%{
+        color: red;
+    }
+    20%{
+        color: green;
+    }
+        30%{
+        color: blue;
+    }
+        40%{
+        color: yellow;
+    }
+        50%{
+        color: purple;
+    }
+        60%{
+        color: pink;
+    }
+        70%{
+        color: aqua;
+    }
+        80%{
+        color: orangered;
+    }
+        90%{
+        color: gray;
+    }
+        100%{
+        color: orange;
+    }
+
+
+}
+
+.bg-animation{
+    animation-name: bg-animation;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes bg-animation{
+    0%{
+        background-color: orange;
+    }
+    10%{
+        background-color: red;
+    }
+    20%{
+        background-color: green;
+    }
+        30%{
+        background-color: blue;
+    }
+        40%{
+        background-color: yellow;
+    }
+        50%{
+        background-color: purple;
+    }
+        60%{
+        background-color: pink;
+    }
+        70%{
+        background-color: aqua;
+    }
+        80%{
+        background-color: orangered;
+    }
+        90%{
+        background-color: gray;
+    }
+        100%{
+        background-color: orange;
+    }
+
+
+}
+
+.mx-6{
+    margin-inline: 70px !important;
+}
+
+.ms-6{
+    margin-left: 190px;
+}
+
+.bg-kutu{
+    background: linear-gradient(180deg, rgb(243, 180, 72) 0%, rgb(153, 90, -18) 100%);
+}
+
+
+.bg-footer{
+    background-color: #1F1F1F;
+}
+
+.bg-i{
+    background-color: #C7C7C7;
+}
+
+.pe-6{
+    padding-right: 25%;
+}
